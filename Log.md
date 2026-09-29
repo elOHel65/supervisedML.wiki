@@ -8,3 +8,5 @@ I also wrote and ran a script to inspect the URL data. It found no blank
 URLs or labels, but 425 links were repeated; none had conflicting labels.
 I decided to remove exact repeats before dividing the data into training
 and test groups.
+
+I removed exact repeated links and made a repeatable 80/20 split: 188,296 training links and 47,074 test links, with no link in both groups.
